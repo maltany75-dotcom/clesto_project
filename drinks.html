@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BURGER_BOOM.css">
+    <script src="burger.js">
+    </script>
+</head>
+
+<body class="no-select">
+    <header id="header4">
+        <nav id="nav4">
+            <div class="back">
+                <a href="index.html" class="b" title="العودة إلى الصفحة الرئيسية">&#8594;</a>
+            </div>
+            <h2>🥤 المشروبات</h2>
+            <div id="carticon" class="no-select">
+                🛒 <span id="cartcount">0</span>
+                <div id="cartDropdown">
+                    <ul id="cartItems"></ul>
+                    <p id="emptyCart">السلة فارغة</p>
+                    <div class="payment-methods">
+                        <p class="pay-title">💳 طريقة الدفع</p>
+
+                        <label class="pay-option">
+        <input type="radio" name="payment" value="transfer" checked>
+        <span>📱 تحويل (شام كاش / سيريتل كاش)</span>
+    </label> <label class="pay-option">
+        <input type="radio" name="payment" value="mtn" checked>
+        <span>📱 MTN كاش</span>
+    </label>
+
+                        <label class="pay-option">
+        <input type="radio" name="payment" value="visa">
+        <span>💳 بطاقة فيزا / ماستركارد</span>
+    </label>
+                    </div>
+                    <button id="sendOrderBtn" onclick="sendOrder()">
+                        إرسال الطلب
+                    </button><button id="closeCartBtn">إغلاق السلة ✖</button>
+                </div>
+            </div>
+    </header>
+    <section>
+        <div class="h-div1">
+            <div class="h-div2">
+                <img src="photo/28.jpg" loading="lazy" alt="بيبسي">
+                <h2>بيبسي</h2>
+                <p>مشروب غازي بارد ومنعش.</p>
+                <span>5,000 ل.س</span>
+                <button class="ee" onclick="addToCart('بيبسي', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/37.jpg" loading="lazy" alt="بيبسي">
+                <h2>بيبسي دايت</h2>
+                <p>مشروب غازي بارد ومنعش.</p>
+                <span>5,000 ل.س</span>
+                <button class="ee" onclick="addToCart('بيبسي دايت', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/26.jpg" loading="lazy" alt="سفن اب">
+                <h2>سفن اب</h2>
+                <p>مشروب غازي بالليمون بارد ومنعش .</p>
+                <span>5,000 ل.س</span>
+                <button class="ee" onclick="addToCart('سفن اب', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/35.jpg" loading="lazy" alt="فانتا">
+                <h2>فانتا</h2>
+                <p>مشروب غازي بارد ومنعش.</p>
+                <span>5,000 ل.س</span>
+                <button class="ee" onclick="addToCart('فانتا', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/27.jpg" loading="lazy" alt="عصير برتقال">
+                <h2>عصير برتقال</h2>
+                <p>عصير طبيعي 100% بدون إضافات.</p>
+                <span>15,000 ل.س</span>
+                <button class="ee" onclick="addToCart('عصير برتقال', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/25.jpg" loading="lazy" alt="ميلك شيك شوكولا">
+                <h2>ميلك شيك شوكولا</h2>
+                <p>حليب، آيس كريم، وصوص شوكولا.</p>
+                <span>20,000 ل.س</span>
+                <button class="ee" onclick="addToCart('ميلك شيك شوكولا', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/24.jpg" loading="lazy" alt="ميلك شيك فراولة">
+                <h2>ميلك شيك فراولة</h2>
+                <p>منعش، حلو، وطري بشكل رهيب 🍓</p>
+                <span>20,000 ل.س</span>
+                <button class="ee" onclick="addToCart('ميلك شيك فراولة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/38.jpg" loading="lazy" alt="ميلك شيك أوريو">
+                <h2>ميلك شيك أوريو</h2>
+                <p> حليب , بوضة , بسكويت أوريو</p>
+                <span>20,000 ل.س</span>
+                <button class="ee" onclick="addToCart('ميلك شيك أوريو', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/36.jpg" loading="lazy" alt="سبرايت">
+                <h2>سبرايت</h2>
+                <p>مشروب غازي بارد ومنعش.</p>
+                <span>5,000 ل.س</span>
+                <button class="ee" onclick="addToCart('سبرايت', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/23.jpg" loading="lazy" alt="ماء معدنية">
+                <h2>ماء معدنية</h2>
+                <p>قارورة ماء باردة.</p>
+                <span>2,000 ل.س</span>
+                <button class="ee" onclick="addToCart('ماء معدنية', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+    </section>
+    <footer class="pro-footer no-select">
+        <div class="footer-container">
+            <!-- العمود 1: اللوقو + الوصف -->
+            <div class="footer-col">
+                <h2 class="footer-logo">𝓬𝓵𝓮𝓼𝓽𝓸 🍔</h2>
+                <p class="footer-desc">
+                    نكهات بتفجّر الحواس، ووجبات ترضي كل الأذواق.<br> جرب الطعم يلي ما بيننسى 😋
+                </p>
+            </div>
+            <!-- العمود 2: روابط -->
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="BURGER_BooM.html">البرغر</a></li>
+                    <li><a href="pizza.html">البيتزا</a></li>
+                    <li><a href="Appetizers and salads.html">المقبلات</a></li>
+                    <li><a href="drinks.html">المشروبات</a></li>
+                </ul>
+            </div>
+            <!-- العمود 3: تواصل -->
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <p>📞 0994610850</p>
+                <p>📍 سوريا - درعا</p>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/963994610850" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/share/1FG1sWVEkZ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.threads.com/@_baa5l__?xmt=AQF00SuAVf8h8cbnJbXNiULK4oNeT8BjxVLr55vB2oSilTA" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <!-- حقوق -->
+        <div class="footer-bottom">
+            &copy; 2026 𝓬𝓵𝓮𝓼𝓽𝓸. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+</body>
+
+</html>

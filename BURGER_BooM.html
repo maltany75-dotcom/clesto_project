@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerBoom 🍔</title>
+    <link rel="stylesheet" href="BURGER_BOOM.css">
+    <script src="burger.js">
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body class="no-select">
+    <header class="header2">
+        <nav id="nav2">
+            <div class="back">
+                <a href="index.html" class="b" title="العودة إلى الصفحة الرئيسية">&#8594;</a>
+            </div>
+            <h2>🍔 البرغر</h2>
+        </nav>
+        <div id="carticon" class="no-select">
+            🛒 <span id="cartcount">0</span>
+            <div id="cartDropdown">
+                <ul id="cartItems"></ul>
+                <p id="emptyCart">السلة فارغة</p>
+                <div class="payment-methods">
+                    <p class="pay-title">💳 طريقة الدفع</p>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="transfer" checked>
+        <span>📱 تحويل (شام كاش / سيريتل كاش)</span>
+    </label> <label class="pay-option">
+        <input type="radio" name="payment" value="mtn" checked>
+        <span>📱 MTN كاش</span>
+    </label>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="visa">
+        <span>💳 بطاقة فيزا / ماستركارد</span>
+    </label>
+                </div>
+                <button id="sendOrderBtn" onclick="sendOrder()">
+                        إرسال الطلب
+                    </button><button id="closeCartBtn">إغلاق السلة ✖</button>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="h-div1">
+            <div class="h-div2">
+                <img src="photo/22.jpg" loading="lazy" alt="برغر نباتي">
+                <h2>برغر نباتي</h2>
+                <p>شريحة نباتية مع خضار طازجة وصوص أفوكادو.</p>
+                <span>20,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر نباتي', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/19.jpg" loading="lazy" alt="برغر سبايسي">
+                <h2>برغر سبايسي</h2>
+                <p>لحم حار، صوص نار، جبنة شيدر.</p>
+                <span>30.000ل.س</span>
+                <button class="ee" onclick="addToCart('برغر سبايسي', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2 ">
+                <img src="photo/20.jpg " loading="lazy" alt="برجر دجاج ">
+                <h2>برغر دجاج</h2>
+                <p>دجاج مقرمش، مايونيز، خس.</p>
+                <span>25,000 ل.س </span>
+                <button class="ee" onclick="addToCart('برغر دجاج', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2 ">
+                <img src="photo/21.jpg " loading="lazy" alt="برجر جبنة ">
+                <h2>برغر جبنة</h2>
+                <p>لحم مشوي مع طبقة جبنة شيدر لذيذة.</p>
+                <span>30,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر جبنة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2 ">
+                <img src=" https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80 " loading="lazy" alt="برغر دبل لحمة">
+                <h2>برغر دبل لحمة</h2>
+                <p>شريحتين لحم مشوي، خس، طماطم، جبنة ،مخلل خيار ، بصل.</p>
+                <span>35,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر دبل لحمة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button></div>
+            <div class="h-div2 ">
+                <img src="photo/29.jpg " loading="lazy" alt="برجر حار ">
+                <h2>برغر حار</h2>
+                <p>لحم مشوي مع جبنة شيدر وملفوف</p>
+                <span>30,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر حار', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button> </div>
+            <div class="h-div2 ">
+                <img src="photo/30.jpg " loading="lazy" alt="برجر صوص حلو ">
+                <h2>برغر صوص حلو</h2>
+                <p>لحم مشوي مع طبقة جبنة شيدر , مخلل , صوص , بيض.</p>
+                <span>30,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر صوص حلو', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button> </div>
+            <div class="h-div2 ">
+                <img src="photo/31.jpg " loading="lazy" alt="برغر لانشون ">
+                <h2>برغر لانشون</h2>
+                <p>لحم مشوي , لحم لانشون , جبنة , بيض.</p>
+                <span>30,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر لانشون', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button> </div>
+            <div class="h-div2 ">
+                <img src="photo/32.jpg " loading="lazy" alt="برجر لحم مشوي">
+                <h2>برغر لحم مشوي</h2>
+                <p>لحم مشوي , بيض , مخلل , خس , بندورة , بصل , صوص حار.</p>
+                <span>30,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر لحم مشوي', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button> </div>
+            <div class="h-div2 ">
+                <img src="photo/33.jpg " loading="lazy" alt="برجر جرجير ">
+                <h2>برغر جرجير</h2>
+                <p>لحم مشوي , جبنة , جرجير.</p>
+                <span>30,000 ل.س</span>
+                <button class="ee" onclick="addToCart('برغر جرجير', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+    </section>
+    <footer class="pro-footer no-select">
+        <div class="footer-container">
+
+            <!-- العمود 1: اللوقو + الوصف -->
+            <div class="footer-col">
+                <h2 class="footer-logo">𝓬𝓵𝓮𝓼𝓽𝓸 🍔</h2>
+                <p class="footer-desc">
+                    نكهات بتفجّر الحواس، ووجبات ترضي كل الأذواق.<br> جرب الطعم يلي ما بيننسى 😋
+                </p>
+            </div>
+
+            <!-- العمود 2: روابط -->
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="BURGER_BooM.html">البرغر</a></li>
+                    <li><a href="pizza.html">البيتزا</a></li>
+                    <li><a href="Appetizers and salads.html">المقبلات</a></li>
+                    <li><a href="drinks.html">المشروبات</a></li>
+                </ul>
+            </div>
+
+            <!-- العمود 3: تواصل -->
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <p>📞 0994610850</p>
+                <p>📍 سوريا - درعا</p>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/963994610850" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/share/1FG1sWVEkZ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.threads.com/@_baa5l__?xmt=AQF00SuAVf8h8cbnJbXNiULK4oNeT8BjxVLr55vB2oSilTA" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- حقوق -->
+        <div class="footer-bottom">
+            &copy; 2026 𝓬𝓵𝓮𝓼𝓽𝓸. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+</body>
+
+</html>

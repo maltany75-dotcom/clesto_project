@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BURGER_BOOM.css">
+    <script src="burger.js">
+    </script>
+</head>
+
+<body class="no-select">
+    <header id="header3">
+        <nav id="nav3">
+            <div class="back">
+                <a href="index.html" class="b" title="العودة إلى الصفحة الرئيسية">&#8594;</a>
+            </div>
+            <h2>🥗 المقبلات والسلطات</h2>
+        </nav>
+        <div id="carticon" class="no-select">
+            🛒 <span id="cartcount">0</span>
+            <div id="cartDropdown">
+                <ul id="cartItems"></ul>
+                <p id="emptyCart">السلة فارغة</p>
+                <div class="payment-methods">
+                    <p class="pay-title">💳 طريقة الدفع</p>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="transfer" checked>
+        <span>📱 تحويل (شام كاش / سيريتل كاش)</span>
+    </label> <label class="pay-option">
+        <input type="radio" name="payment" value="mtn" checked>
+        <span>📱 MTN كاش</span>
+    </label>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="visa">
+        <span>💳 بطاقة فيزا / ماستركارد</span>
+    </label>
+                </div>
+                <button id="sendOrderBtn" onclick="sendOrder()">
+                        إرسال الطلب
+                    </button><button id="closeCartBtn">إغلاق السلة ✖</button>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="h-div1">
+            <div class="h-div2">
+                <img src="photo/3.jpg" loading="lazy" alt="بطاطا مقلية ">
+                <h2>بطاطا مقلية</h2>
+                <p>مقرمشة وساخنة، تقدم مع صوص كاتشب.</p>
+                <span>7,000 ل.س</span>
+                <button class="ee" onclick="addToCart('بطاطا مقلية', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/11.jpg" loading="lazy" alt="بطاطا مقلية مع جبنة">
+                <h2>بطاطا مقلية مع الجبنة</h2>
+                <p>مقرمشة وساخنة، تقدم مع جبنة</p>
+                <span>10,000 ل.س</span>
+                <button class="ee" onclick="addToCart('بطاطا مقلية مع جبنة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/12.jpg" loading="lazy" alt="أصابع جبنة">
+                <h2>أصابع الجبنة</h2>
+                <p>أصابع موزاريلا مقلية تقدم مع صوص مارينارا.</p>
+                <span>12,000 ل.س</span>
+                <button class="ee" onclick="addToCart('أصابع جبنة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/13.jpg" loading="lazy" alt="ناغتس الدجاج">
+                <h2>ناغتس الدجاج</h2>
+                <p>قطع دجاج مقلية ذهبية تقدم مع صوص كاتشب أو خردل.</p>
+                <span>15,000 ل.س</span>
+                <button class="ee" onclick="addToCart('ناغتس الدجاج', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/16.jpg" loading="lazy" alt="فتوش">
+                <h2> فتوش</h2>
+                <p>خضار طازجة مع خبز مقلي ودبس رمان.</p>
+                <span>9,000 ل.س</span>
+                <button class="ee" onclick="addToCart('فتوش', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/14.jpg" loading="lazy" alt="سلطة سيزر">
+                <h2>سلطة سيزر بالدجاج</h2>
+                <p>خس، دجاج مشوي، جبنة بارميزان، صوص سيزر.</p>
+                <span>14,000 ل.س</span>
+                <button class="ee" onclick="addToCart('سلطة سيزر', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/15.jpg" loading="lazy" alt="تبولة">
+                <h2>تبولة</h2>
+                <p>بقدونس، برغل، بندورة، نعنع، ليمون وزيت زيتون.</p>
+                <span>10,000 ل.س</span>
+                <button class="ee" onclick="addToCart('تبولة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/17.jpg" loading="lazy" alt="سلطة جرجير">
+                <h2>سلطة جرجير</h2>
+                <p>جرجير ، بندورة ، بيض مسلوق ، قريدس ، حمض الليمون</p>
+                <span>12,000 ل.س</span>
+                <button class="ee" onclick="addToCart('سلطة جرجير', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/18.jpg" loading="lazy" alt="سلطة يونانية">
+                <h2>سلطة يونانية</h2>
+                <p>خيار، طماطم، زيتون أسود، جبنة فيتا، زيت زيتون.</p>
+                </button><span>14,000 ل.س</span>
+                <button class="ee" onclick="addToCart('سلطة يونانية', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+            <div class="h-div2">
+                <img src="photo/34.jpg" loading="lazy" alt="صحن حمص">
+                <h2>صحن حمص</h2>
+                <p>حمص ناعم , حمص حب , زيت زيتون</p>
+                <span>14,000 ل.س</span>
+                <button class="ee" onclick="addToCart('صحن حمص', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+            </div>
+        </div>
+    </section>
+    <footer class="pro-footer no-select">
+        <div class="footer-container">
+
+            <!-- العمود 1: اللوقو + الوصف -->
+            <div class="footer-col">
+                <h2 class="footer-logo">𝓬𝓵𝓮𝓼𝓽𝓸 🍔</h2>
+                <p class="footer-desc">
+                    نكهات بتفجّر الحواس، ووجبات ترضي كل الأذواق.<br> جرب الطعم يلي ما بيننسى 😋
+                </p>
+            </div>
+
+            <!-- العمود 2: روابط -->
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="BURGER_BooM.html">البرغر</a></li>
+                    <li><a href="pizza.html">البيتزا</a></li>
+                    <li><a href="Appetizers and salads.html">المقبلات</a></li>
+                    <li><a href="drinks.html">المشروبات</a></li>
+                </ul>
+            </div>
+
+            <!-- العمود 3: تواصل -->
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <p>📞 0994610850</p>
+                <p>📍 سوريا - درعا</p>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/963994610850" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/share/1FG1sWVEkZ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.threads.com/@_baa5l__?xmt=AQF00SuAVf8h8cbnJbXNiULK4oNeT8BjxVLr55vB2oSilTA" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- حقوق -->
+        <div class="footer-bottom">
+            &copy; 2026 𝓬𝓵𝓮𝓼𝓽𝓸. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BURGER_BOOM.css">
+    <script src="burger.js">
+    </script>
+</head>
+
+<body class="no-select">
+    <header id="header5">
+        <nav id="nav5">
+            <div class="back">
+                <a href="index.html" class="b" title="العودة إلى الصفحة الرئيسية">&#8594;</a>
+            </div>
+            <h2>🍕 البيتزا</h2>
+        </nav>
+        <div id="carticon" class="no-select">
+            🛒 <span id="cartcount">0</span>
+            <div id="cartDropdown">
+                <ul id="cartItems"></ul>
+                <p id="emptyCart">السلة فارغة</p>
+                <div class="payment-methods">
+                    <p class="pay-title">💳 طريقة الدفع</p>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="transfer" checked>
+        <span>📱 تحويل (شام كاش / سيريتل كاش)</span>
+    </label> <label class="pay-option">
+        <input type="radio" name="payment" value="mtn" checked>
+        <span>📱 MTN كاش</span>
+    </label>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="visa">
+        <span>💳 بطاقة فيزا / ماستركارد</span>
+    </label>
+                </div>
+                <button id="sendOrderBtn" onclick="sendOrder()">
+                        إرسال الطلب
+                    </button><button id="closeCartBtn">إغلاق السلة ✖</button>
+            </div>
+        </div>
+    </header>
+    <div class="h-div1">
+        <div class="h-div2">
+            <img src="photo/5.jpg" loading="lazy" alt="بيتزا الفصوال الأربعة">
+            <h2>بيتزا الفصول الأربعة</h2>
+            <p>الخرشوف، والطماطم، والريحان، والفطر، والبروستيتو، والزيتون</p>
+            <span>40,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا الفصول الأربعة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/1.jpg" loading="lazy" alt="بيتزا بيبروني">
+            <h2>بيتزا بيبروني</h2>
+            <p>عجينة ذهبية، طبقة جبنة، شرائح بيبروني حار، صوص طماطم.</p>
+            <span>27,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا بيبروني', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/4.jpg" loading="lazy" alt="بيتزا مارغريتا ">
+            <h2>بيتزا مارغريتا</h2>
+            <p>صوص طماطم، جبنة موزاريلا، ريحان طازج.</p>
+            <span>25,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا مارغريتا', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/6.jpg" loading="lazy" alt="بيتزا دجاج باربيكيو">
+            <h2>بيتزا دجاج باربيكيو</h2>
+            <p>دجاج مشوي، صوص باربيكيو، بصل، جبنة.</p>
+            <span>30,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا دجاج باربيكيو', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/7.jpg" loading="lazy" alt="بيتزا التونة ">
+            <h2>بيتزا التونة</h2>
+            <p>تونة، بصل، زيتون، صوص طماطم، جبنة.</p>
+            <span>26,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا التونة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/8.jpg" loading="lazy" alt="بيتزا خضار">
+            <h2>بيتزا الخضار</h2>
+            <p>فلفل، زيتون، مشروم، بصل، طماطم، جبنة.</p>
+            <span>24,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا خضار', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/2.jpg" loading="lazy" alt="بيتزا الفطر">
+            <h2>بيتزا الفطر</h2>
+            <p>مشروم طازج، جبنة موزاريلا، صوص طماطم.</p>
+            <span>24,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا الفطر', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/9.jpg" loading="lazy" alt="بيتزا سوبريم">
+            <h2>بيتزا سوبريم</h2>
+            <p>لحوم، خضار، فطر، زيتون، جبنة.</p>
+            <span>33,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا سوبريم', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/10.jpg" loading="lazy" alt="بيتزا هاواي">
+            <h2>بيتزا هاواي</h2>
+            <p>أناناس، ديك رومي، جبنة وصوص طماطم.</p>
+            <span>29,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا هاواي', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+        <div class="h-div2">
+            <img src="photo/100.jpg" loading="lazy" alt="بيتزا الفصوال الأربعة">
+            <h2>بيتزا الفصول الأربعة</h2>
+            <p>الخرشوف، والطماطم، والريحان، والفطر، والبروستيتو، والزيتون</p>
+            <span>40,000 ل.س</span>
+            <button class="ee" onclick="addToCart('بيتزا الفصول الأربعة', this.parentElement.querySelector('img'))">
+  أضف إلى السلة
+</button>
+        </div>
+    </div>
+    <footer class="pro-footer no-select">
+        <div class="footer-container">
+
+            <!-- العمود 1: اللوقو + الوصف -->
+            <div class="footer-col">
+                <h2 class="footer-logo">𝓬𝓵𝓮𝓼𝓽𝓸 🍔</h2>
+                <p class="footer-desc">
+                    نكهات بتفجّر الحواس، ووجبات ترضي كل الأذواق.<br> جرب الطعم يلي ما بيننسى 😋
+                </p>
+            </div>
+
+            <!-- العمود 2: روابط -->
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="BURGER_BooM.html">البرغر</a></li>
+                    <li><a href="pizza.html">البيتزا</a></li>
+                    <li><a href="Appetizers and salads.html">المقبلات</a></li>
+                    <li><a href="drinks.html">المشروبات</a></li>
+                </ul>
+            </div>
+
+            <!-- العمود 3: تواصل -->
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <p>📞 0994610850</p>
+                <p>📍 سوريا - درعا</p>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/963994610850" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/share/1FG1sWVEkZ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.threads.com/@_baa5l__?xmt=AQF00SuAVf8h8cbnJbXNiULK4oNeT8BjxVLr55vB2oSilTA" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- حقوق -->
+        <div class="footer-bottom">
+            &copy; 2026 𝓬𝓵𝓮𝓼𝓽𝓸. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+</body>
+
+</html>

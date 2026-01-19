@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clesto</title>
+    <link rel="stylesheet" href="BURGER_BOOM.css" />
+    <script src="burger.js">
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body class="no-select">
+    <header class="header1">
+        <nav class="nav1">
+            <div class="header-text">🍔🍕 𝓬𝓵𝓮𝓼𝓽𝓸 🥗🥤</div>
+        </nav>
+        <button id="quickOrderBtn">⚡</button>
+        <div id="quickOrderPopup">
+            <h3>الطلب السريع</h3>
+            <ul>
+                <li>
+                    برغر دجاج
+                    <button onclick="addToCart('برغر دجاج')">+</button>
+                </li>
+                <li>
+                    برغر لانشون
+                    <button onclick="addToCart('برغر لانشون')">+</button>
+                </li>
+                <li>
+                    برجر لحم مشوي
+                    <button onclick="addToCart('برجر لحم مشوي')">+</button>
+                </li>
+                <li>
+                    بيتزا دجاج باربيكيو
+                    <button onclick="addToCart('بيتزا دجاج باربيكيو')">+</button>
+                </li>
+                <li>
+                    بيتزا مارجريتا
+                    <button onclick="addToCart('بيتزا مارجريتا')">+</button>
+                </li>
+                <li>
+                    بيتزا الفصوال الأربعة
+                    <button onclick="addToCart('بيتزا الفصوال الأربعة')">+</button>
+                </li>
+                <li>
+                    سلطة جرجير
+                    <button onclick="addToCart('سلطة جرجير')">+</button>
+                </li>
+                <li>
+                    سلطة سيزر
+                    <button onclick="addToCart('سلطة سيزر')">+</button>
+                </li>
+                <li>
+                    بطاطا مقلية
+                    <button onclick="addToCart('بطاطا مقلية')">+</button>
+                </li>
+                <li>
+                    بيبسي
+                    <button onclick="addToCart('بيبسي')">+</button>
+                </li>
+                <li>
+                    ميلك شيك أوريو
+                    <button onclick="addToCart('ميلك شيك أوريو')">+</button>
+                </li>
+                <li>
+                    ماء معدنية
+                    <button onclick="addToCart('ماء معدنية')">+</button>
+                </li>
+            </ul>
+            <button id="closeQuick">إغلاق</button></div>
+        <div id="carticon">
+            🛒 <span id="cartcount">0</span>
+            <div id="cartDropdown">
+                <ul id="cartItems"></ul>
+                <p id="emptyCart">السلة فارغة</p>
+                <div class="payment-methods">
+                    <p class="pay-title">💳 طريقة الدفع</p>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="transfer" checked>
+        <span>📱 تحويل (شام كاش / سيريتل كاش)</span>
+    </label> <label class="pay-option">
+        <input type="radio" name="payment" value="mtn" checked>
+        <span>📱 MTN كاش</span>
+    </label>
+
+                    <label class="pay-option">
+        <input type="radio" name="payment" value="visa">
+        <span>💳 بطاقة فيزا / ماستركارد</span>
+    </label>
+                </div>
+                <button id="sendOrderBtn" onclick="sendOrder()">
+                        إرسال الطلب
+                    </button><button id="closeCartBtn">إغلاق السلة ✖</button>
+            </div>
+        </div>
+        <center><br>
+            <div class="social-icons">
+                <a href="https://wa.me/963994610850" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </center>
+    </header>
+    <main class="mm">
+        <h1>🍟 أهلاً بك في عالم النكهات</h1>
+        <p>جاهز تدخل جو اللذاذة؟ اختار قسمك المفضل وابدأ رحلة الجوع !</p>
+        <div class="oo no-select">
+            <a href="BURGER_BooM.html" class="hh">🍔 البرغر</a>
+            <a href="pizza.html" class="hh">🍕 البيتزا</a>
+            <a href="Appetizers and salads.html" class="hh">🥗 المقبلات والسلطات</a>
+            <a href="drinks.html" class="hh">🥤 المشروبات</a>
+        </div>
+        <section class="food-slider">
+            <!-- الصف الأول -->
+            <div class="slider-row">
+                <div class="slider-track left">
+                    <div class="slide"><img src="photo/1.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/2.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/3.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/4.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/5.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/6.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/8.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/9.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/10.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/11.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/12.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/13.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/14.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/15.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/16.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/17.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/18.jpg" loading="lazy"></div>
+                </div>
+            </div>
+            <!-- الصف الثاني -->
+            <div class="slider-row">
+                <div class="slider-track right">
+                    <div class="slide"><img src="photo/19.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/20.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/21.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/22.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/23.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/24.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/25.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/26.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/27.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/28.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/29.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/30.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/31.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/32.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/34.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/35.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/36.jpg" loading="lazy"></div>
+                    <div class="slide"><img src="photo/38.jpg" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="pro-footer">
+        <div class="footer-container">
+
+            <!-- العمود 1: اللوقو + الوصف -->
+            <div class="footer-col">
+                <h2 class="footer-logo">𝓬𝓵𝓮𝓼𝓽𝓸 🍔</h2>
+                <p class="footer-desc">
+                    نكهات بتفجّر الحواس، ووجبات ترضي كل الأذواق.<br> جرب الطعم يلي ما بيننسى 😋
+                </p>
+            </div>
+
+            <!-- العمود 2: روابط -->
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="BURGER_BooM.html">البرغر</a></li>
+                    <li><a href="pizza.html">البيتزا</a></li>
+                    <li><a href="Appetizers and salads.html">المقبلات</a></li>
+                    <li><a href="drinks.html">المشروبات</a></li>
+                </ul>
+            </div>
+
+            <!-- العمود 3: تواصل -->
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <p>📞 0994610850</p>
+                <p>📍 سوريا - درعا</p>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/963994610850" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.facebook.com/share/1FG1sWVEkZ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.threads.com/@_baa5l__?xmt=AQF00SuAVf8h8cbnJbXNiULK4oNeT8BjxVLr55vB2oSilTA" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- حقوق -->
+        <div class="footer-bottom">
+            &copy; 2026 𝓬𝓵𝓮𝓼𝓽𝓸. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+</body>
+
+</html>
